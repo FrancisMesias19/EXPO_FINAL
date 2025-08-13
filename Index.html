@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Web - Barra de Navegación</title>
+    <link rel="stylesheet" href="StyleIndex.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FC Barcelona</div>
+        <ul>
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="partidos.html">Horarios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+ </nav>
+
+    <div class="slider" id="slider">
+        <div class="slides">
+            <div class="slide"><img src="img/camp nou.jpg" alt="Camp Nou"></div>
+            <div class="slide"><img src="img/jugadores.webp" alt="Jugadores"></div>
+            <div class="slide"><img src="img/aficion.webp" alt="Afición"></div>
+        </div>
+    </div>
+
+    <section class="cuadros-destacados">
+        <div class="cuadro-img">
+            <img src="img/escudo.jpg" alt="Escudo FC Barcelona">
+        </div>
+        <div class="cuadro-info">
+            <h2>Visita el Camp Nou!!!</h2>
+            <p>Descubre la historia, los trofeos y la pasión azulgrana en el estadio más emblemático de Europa. Vive la experiencia Barça con un tour inolvidable y enterate sobre la historia completa del Fc Barcelona.</p>
+            <a href="historia.html" class="btn-tour">Ver mas</a>
+        </div>
+    </section>
+  
+    <section class="tarjetas-cuerpo">
+        <h2 style="text-align:center; margin:40px 0 20px 0; color:#222;">Jugadores Destacados</h2>
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <img src="img/LAMINE YAMAL.png" alt="Jugador 1">
+                <h3>Lamine Yamal</h3>
+                <p>Delantero Extremo estrella con tan solo 18 años.</p>
+                <a href="https://en.wikipedia.org/wiki/Lamine_Yamal" target="_blank" class="btn-tour">Ver su historia</a>
+            </div>
+            <div class="tarjeta">
+                <img src="img/MESSI.jpg" alt="Jugador 2">
+                <h3>Lionel Messi</h3>
+                <p>El mejor jugador y idolo de Barcelona.</p>
+                <a href="https://en.wikipedia.org/wiki/Lionel_Messi" target="_blank" class="btn-tour">Ver su historia</a>
+            </div>
+            <div class="tarjeta">
+                <img src="img/ronaldinho.jpg" alt="Jugador 3">
+                <h3>Ronaldinho Gaucho</h3>
+                <p>El mejor regateador del Barcelona.</p>
+                <a href="https://en-m-wikipedia-org.translate.goog/wiki/Ronaldinho?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc" target="_blank" class="btn-tour">Ver su historia</a>
+            </div>
+            <div class="tarjeta">
+                <img src="img/cruyff.jpg" alt="Jugador 4">
+                <h3>Johan Cruyff</h3>
+                <p>Jugador que cambio la visión de barcelona.</p>
+                <a href="https://en.wikipedia.org/wiki/Johan_Cruyff" target="_blank" class="btn-tour">Ver su historia</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-contacto">
+        <div class="info-box">
+            <h4>Contacto</h4>
+            <p><strong>Email:</strong> oab@fcbarcelona.cat</p>
+            <p><strong>Teléfono:</strong> +34 93 496 36 00</p>
+        </div>
+        <div class="info-box">
+            <h4>Dirección del estadio</h4>
+            <p>Camp Nou, C. d'Arístides Maillol, 12, 08028 Barcelona, España</p>
+        </div>
+        <div class="info-box">
+            <h4>Horario de Partidos</h4>
+            <a href="partidos.html" class="btn-tour">Ver Horarios</a>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        &copy; 2025 FC Barcelona. Todos los derechos reservados.
+    </footer>
+
+    <script>
+        // Slider automático
+        const slides = document.querySelector('.slides');
+        const slideCount = document.querySelectorAll('.slide').length;
+        let currentIndex = 0;
+        setInterval(() => {
+            currentIndex = (currentIndex + 1) % slideCount;
+            slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }, 3000);
+    </script>
+
+</body>
+</html>

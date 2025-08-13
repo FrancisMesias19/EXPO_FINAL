@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Web - Barra de Navegación</title>
+    <link rel="stylesheet" href="StyleIndex.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FC Barcelona</div>
+        <ul>
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="partidos.html">Horarios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+ </nav>
+
+    <section class="video-section">
+        <h2 style="text-align:center; color:#222; margin-bottom:18px;">Video Destacado</h2>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/IsOalN1lqgY?si=OD_1nwS-03kWGmsQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section class="himno-section">
+        <h1 style="text-align:center; color:#003366; margin:32px 0 10px 0;">Himno de Barcelona</h1>
+        <p style="max-width:700px; margin:0 auto 18px auto; text-align:center; color:#222; font-size:1.1em;">
+            El himno oficial del FC Barcelona, conocido como "Cant del Barça", fue compuesto en 1974 por Jaume Picas y Josep Maria Espinàs con música de Manuel Valls. Se estrenó con motivo del 75º aniversario del club y desde entonces se interpreta antes de cada partido en el Camp Nou, siendo símbolo de identidad y unión para todos los culés.
+        </p>
+        <div style="display:flex; justify-content:center;">
+            <audio controls>
+                <source src="audio/Himne del F.C Barcelona.mp3" type="">
+            </audio>
+        </div>
+    </section>
+
+    <section class="info-contacto">
+        <div class="info-box">
+            <h4>Contacto</h4>
+            <p><strong>Email:</strong> oab@fcbarcelona.cat</p>
+            <p><strong>Teléfono:</strong> +34 93 496 36 00</p>
+        </div>
+        <div class="info-box">
+            <h4>Dirección del estadio</h4>
+            <p>Camp Nou, C. d'Arístides Maillol, 12, 08028 Barcelona, España</p>
+        </div>
+        <div class="info-box">
+            <h4>Horario de Partidos</h4>
+            <a href="partidos.html" class="btn-tour">Ver Horarios</a>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        &copy; 2025 FC Barcelona. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
